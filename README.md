@@ -3,7 +3,8 @@
 ## Academic Details
 - **College:** Govt. College of Engineering & Ceramic Technology
 - **Department:** Information Technology
-- **Submitted by:** Sudip Chakraborty
+- **Submitted by:** Sudip Chakraborty-GCECTB-L26-2007
+- **Semester:** 3rd
 - **Guide:** Arijit Midya
 - **Academic Year:** 2026-27
 
