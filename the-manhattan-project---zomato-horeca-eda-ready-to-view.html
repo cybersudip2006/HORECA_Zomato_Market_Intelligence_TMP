@@ -1,0 +1,1284 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>The Manhattan Project: HORECA (Zomato) EDA — Sudip Chakraborty | Team Neuronauts</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&amp;family=Fira+Code:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { margin: 0; padding: 0; background: #e8f5e9; font-family: 'DM Sans', sans-serif; color: #1b2e1e; }
+    .slide-container {
+      width: 1280px;
+      height: 720px;
+      margin: 0 auto;
+      overflow: hidden;
+      box-sizing: border-box;
+      font-family: 'DM Sans', sans-serif;
+    }
+  </style>
+<style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>*, ::before, ::after {--tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x:  ;--tw-pan-y:  ;--tw-pinch-zoom:  ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position:  ;--tw-gradient-via-position:  ;--tw-gradient-to-position:  ;--tw-ordinal:  ;--tw-slashed-zero:  ;--tw-numeric-figure:  ;--tw-numeric-spacing:  ;--tw-numeric-fraction:  ;--tw-ring-inset:  ;--tw-ring-offset-width: 0px;--tw-ring-offset-color: #fff;--tw-ring-color: rgb(59 130 246 / 0.5);--tw-ring-offset-shadow: 0 0 #0000;--tw-ring-shadow: 0 0 #0000;--tw-shadow: 0 0 #0000;--tw-shadow-colored: 0 0 #0000;--tw-blur:  ;--tw-brightness:  ;--tw-contrast:  ;--tw-grayscale:  ;--tw-hue-rotate:  ;--tw-invert:  ;--tw-saturate:  ;--tw-sepia:  ;--tw-drop-shadow:  ;--tw-backdrop-blur:  ;--tw-backdrop-brightness:  ;--tw-backdrop-contrast:  ;--tw-backdrop-grayscale:  ;--tw-backdrop-hue-rotate:  ;--tw-backdrop-invert:  ;--tw-backdrop-opacity:  ;--tw-backdrop-saturate:  ;--tw-backdrop-sepia:  ;--tw-contain-size:  ;--tw-contain-layout:  ;--tw-contain-paint:  ;--tw-contain-style:  
+}::backdrop {--tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x:  ;--tw-pan-y:  ;--tw-pinch-zoom:  ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position:  ;--tw-gradient-via-position:  ;--tw-gradient-to-position:  ;--tw-ordinal:  ;--tw-slashed-zero:  ;--tw-numeric-figure:  ;--tw-numeric-spacing:  ;--tw-numeric-fraction:  ;--tw-ring-inset:  ;--tw-ring-offset-width: 0px;--tw-ring-offset-color: #fff;--tw-ring-color: rgb(59 130 246 / 0.5);--tw-ring-offset-shadow: 0 0 #0000;--tw-ring-shadow: 0 0 #0000;--tw-shadow: 0 0 #0000;--tw-shadow-colored: 0 0 #0000;--tw-blur:  ;--tw-brightness:  ;--tw-contrast:  ;--tw-grayscale:  ;--tw-hue-rotate:  ;--tw-invert:  ;--tw-saturate:  ;--tw-sepia:  ;--tw-drop-shadow:  ;--tw-backdrop-blur:  ;--tw-backdrop-brightness:  ;--tw-backdrop-contrast:  ;--tw-backdrop-grayscale:  ;--tw-backdrop-hue-rotate:  ;--tw-backdrop-invert:  ;--tw-backdrop-opacity:  ;--tw-backdrop-saturate:  ;--tw-backdrop-sepia:  ;--tw-contain-size:  ;--tw-contain-layout:  ;--tw-contain-paint:  ;--tw-contain-style:  
+}.z-20 {z-index: 20
+}.flex {display: flex
+}.inline-flex {display: inline-flex
+}.hidden {display: none
+}.h-5 {height: 1.25rem
+}.h-8 {height: 2rem
+}.h-9 {height: 2.25rem
+}.h-screen {height: 100vh
+}.w-5 {width: 1.25rem
+}.w-8 {width: 2rem
+}.w-full {width: 100%
+}.flex-shrink-0 {flex-shrink: 0
+}.cursor-pointer {cursor: pointer
+}.select-none {-webkit-user-select: none;user-select: none
+}.flex-col {flex-direction: column
+}.items-center {align-items: center
+}.justify-center {justify-content: center
+}.justify-between {justify-content: space-between
+}.gap-3 {gap: 0.75rem
+}.overflow-hidden {overflow: hidden
+}.rounded-\[48px\] {border-radius: 48px
+}.rounded-full {border-radius: 9999px
+}.border-none {border-style: none
+}.bg-\[\#FAF9F9\] {--tw-bg-opacity: 1;background-color: rgb(250 249 249 / var(--tw-bg-opacity, 1))
+}.bg-transparent {background-color: transparent
+}.bg-white {--tw-bg-opacity: 1;background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
+}.bg-white\/50 {background-color: rgb(255 255 255 / 0.5)
+}.p-0 {padding: 0px
+}.p-1 {padding: 0.25rem
+}.p-2 {padding: 0.5rem
+}.px-8 {padding-left: 2rem;padding-right: 2rem
+}.py-2 {padding-top: 0.5rem;padding-bottom: 0.5rem
+}.font-normal {font-weight: 400
+}.tabular-nums {--tw-numeric-spacing: tabular-nums;font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)
+}.leading-\[0\] {line-height: 0
+}.text-black {--tw-text-opacity: 1;color: rgb(0 0 0 / var(--tw-text-opacity, 1))
+}.text-gray-700 {--tw-text-opacity: 1;color: rgb(55 65 81 / var(--tw-text-opacity, 1))
+}.shadow-md {--tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}.backdrop-blur-sm {--tw-backdrop-blur: blur(4px);-webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+}.transition-all {transition-property: all;transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);transition-duration: 150ms
+}.transition-colors {transition-property: color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);transition-duration: 150ms
+}.duration-300 {transition-duration: 300ms
+}.hover\:text-black:hover {--tw-text-opacity: 1;color: rgb(0 0 0 / var(--tw-text-opacity, 1))
+}.disabled\:cursor-not-allowed:disabled {cursor: not-allowed
+}.disabled\:opacity-30:disabled {opacity: 0.3
+}.dark\:bg-\[\#1f1f1f\]:is(.dark *) {--tw-bg-opacity: 1;background-color: rgb(31 31 31 / var(--tw-bg-opacity, 1))
+}.dark\:bg-gray-800:is(.dark *) {--tw-bg-opacity: 1;background-color: rgb(31 41 55 / var(--tw-bg-opacity, 1))
+}.dark\:bg-gray-800\/50:is(.dark *) {background-color: rgb(31 41 55 / 0.5)
+}.dark\:text-gray-200:is(.dark *) {--tw-text-opacity: 1;color: rgb(229 231 235 / var(--tw-text-opacity, 1))
+}.dark\:text-gray-300:is(.dark *) {--tw-text-opacity: 1;color: rgb(209 213 219 / var(--tw-text-opacity, 1))
+}.dark\:hover\:text-white:hover:is(.dark *) {--tw-text-opacity: 1;color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>/* The container that fills available space and centers the slide. */
+#slideshow-holder {
+    flex-grow: 1;
+    width: 100%;
+    padding: 0.25rem 1rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* UI controls should not be text-selectable. */
+#nav-controls.select-none,
+#theme-toggle.select-none {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* The slide canvas, scaled via CSS zoom to fit available space. */
+#slideshow-wrapper {
+    width: 1280px;
+    height: 720px;
+    position: relative;
+    flex-shrink: 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    overflow: hidden;
+}
+
+/* Update slide container styles */
+.slide-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Make the active slide visible */
+.slide-container.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+</style><script src="https://cdn.tailwindcss.com/3.4.17"></script><script>tailwind.config = {
+  darkMode: 'class',
+  corePlugins: {
+    preflight: false,
+  },
+};
+</script></head>
+<body class="bg-white dark:bg-[#1f1f1f] flex flex-col h-screen transition-colors duration-300 gap-3">
+
+  <!-- SLIDE 1: TITLE (DARK GREEN + RED ACCENT) -->
+  
+
+  <!-- SLIDE 2: TABLE OF CONTENTS -->
+  
+
+  <!-- SLIDE 3: PROBLEM STATEMENT -->
+  
+
+  <!-- SLIDE 4: DATASET OVERVIEW -->
+  
+
+  <!-- SLIDE 5: PYTHON LIBRARIES -->
+  
+
+  <!-- SLIDE 6: CODE - DATA QUALITY -->
+  
+
+  <!-- SLIDE 7: CODE - OUTLIER DETECTION -->
+  
+
+  <!-- SLIDE 8: FEATURE ENGINEERING -->
+  
+
+  <!-- SLIDE 9: SECTION DIVIDER 02 -->
+  
+
+  <!-- SLIDE 10: PRICE DISTRIBUTION BIG NUMBER -->
+  
+
+  <!-- SLIDE 11: FOOD PRICE BAR CHART -->
+  
+
+  <!-- SLIDE 12: RIGHT-SKEWED INSIGHTS + FRIES PHOTO -->
+  
+
+  <!-- SLIDE 13: UNIVARIATE SUMMARY TABLE -->
+  
+
+  <!-- SLIDE 14: TOP CUISINE CONCENTRATION -->
+  
+
+  <!-- SLIDE 15: SECTION DIVIDER 03 -->
+  
+
+  <!-- SLIDE 16: CUISINE DEMAND VS RATING -->
+  
+
+  <!-- SLIDE 17: CORRELATION METRICS -->
+  
+
+  <!-- SLIDE 18: PRICE TIERS & RATINGS -->
+  
+
+  <!-- SLIDE 19: BESTSELLER LIFT -->
+  
+
+  <!-- SLIDE 20: DESSERTS & KEBAB OPPORTUNITY -->
+  
+
+  <!-- SLIDE 21: MACRO-CITY DEMAND -->
+  
+
+  <!-- SLIDE 22: DINING VS DELIVERY -->
+  
+
+  <!-- SLIDE 23: MULTIVARIATE DRIVERS -->
+  
+
+  <!-- SLIDE 24: THREE-WAY INTERACTIONS -->
+  
+
+  <!-- SLIDE 25: 90-DAY LAUNCH KPI ROW -->
+  
+
+  <!-- SLIDE 26: 90-DAY EXECUTION TIMELINE -->
+  
+
+  <!-- SLIDE 27: SWOT ANALYSIS -->
+  
+
+  <!-- SLIDE 28: LIMITATIONS & FUTURE SCOPE -->
+  
+
+  <!-- SLIDE 29: FINAL STRATEGIC RECOMMENDATION -->
+  
+
+  <!-- SLIDE 30: THANK YOU / CLOSING (DARK GREEN + RED ACCENT) -->
+  
+
+
+
+
+
+
+  
+    
+  
+    
+  
+
+
+
+
+<div id="nav-controls" class="select-none flex-shrink-0 w-full flex items-center justify-between py-2 px-8">
+    <div class="inline-flex items-center h-9 bg-[#FAF9F9] dark:bg-gray-800 rounded-[48px] p-1 gap-3 overflow-hidden">
+        <button id="prev-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <span id="slide-counter" data-format="compact" class="font-normal text-black dark:text-gray-200 tabular-nums select-none" style="font-size:15px;line-height:20px;"></span>
+        <button id="next-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </div>
+    <button id="theme-toggle" class="select-none bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm p-2 rounded-full shadow-md text-gray-700 dark:text-gray-300 hover:text-black dark:hover:text-white transition-all duration-300 z-20 border-none leading-[0] cursor-pointer">
+        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+        <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 -960 960 960"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"></path></svg>
+    </button>
+</div>
+
+<div id="slideshow-holder"><div id="slideshow-wrapper"><div class="slide-container" id="slide1" style="width:1280px;height:720px;overflow:hidden;background:#0e2a17;padding:56px 72px;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1.25;">
+      <p contenteditable="true" style="font-size:15px;font-weight:700;color:#4ade80;letter-spacing:1.5px;text-transform:uppercase;margin:0 0 14px 0;">
+        Sudip Chakraborty  •  Team Neuronauts
+      </p>
+      <h1 contenteditable="true" style="font-size:52px;font-weight:800;color:#ffffff;line-height:1.12;margin:0 0 18px 0;">
+        The Manhattan Project: <span style="color:#ef4444;">Zomato</span> HORECA EDA
+      </h1>
+      <p contenteditable="true" style="font-size:20px;color:#d1fae5;line-height:1.45;margin:0 0 28px 0;">
+        A data-backed launch blueprint using 123,657 real Zomato menu listings across 914 unique outlets and 17 Indian cities.
+      </p>
+      <div style="width:72px;height:4px;background:#ef4444;margin:0 0 20px 0;"></div>
+      <p contenteditable="true" style="font-size:16px;color:#86efac;margin:0;">
+        Govt. College of Engineering and Ceramic Technology </p>
+    </div>
+    <div style="flex:0.9;height:440px;border-radius:16px;overflow:hidden;border:3px solid #22c55e;">
+      <img src="https://img.magnific.com/premium-photo/vegetable-biryani-platter-rustic-table-traditional-indian-festive-food-eid-celebration-catering-marketing_1121645-34737.jpg?semt=ais_hybrid&amp;w=740&amp;q=80" alt="Indian chicken biryani platter" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div><div class="slide-container" id="slide2" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;letter-spacing:1.2px;margin:0 0 8px 0;">ROADMAP</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Table of Contents</h2>
+    <div style="flex-grow:1;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center;">
+      <div style="flex:1 1 30%;background:#ffffff;border-radius:12px;padding:28px;border:1px solid #bbf7d0;">
+        <p contenteditable="true" style="font-size:28px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">01</p>
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 6px 0;">Problem &amp; Dataset Scope</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">123,657 items, 914 outlets, 17 cities.</p>
+      </div>
+      <div style="flex:1 1 30%;background:#ffffff;border-radius:12px;padding:28px;border:1px solid #bbf7d0;">
+        <p contenteditable="true" style="font-size:28px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">02</p>
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 6px 0;">Univariate Analysis</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Skewness, IQR fences, ratings &amp; votes.</p>
+      </div>
+      <div style="flex:1 1 30%;background:#ffffff;border-radius:12px;padding:28px;border:1px solid #bbf7d0;">
+        <p contenteditable="true" style="font-size:28px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">03</p>
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 6px 0;">Bivariate Relationships</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Price vs. rating, correlations, bestsellers.</p>
+      </div>
+      <div style="flex:1 1 30%;background:#ffffff;border-radius:12px;padding:28px;border:1px solid #bbf7d0;">
+        <p contenteditable="true" style="font-size:28px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">04</p>
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 6px 0;">Cuisine &amp; City Opportunity</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Demand vs. quality matrix across India.</p>
+      </div>
+      <div style="flex:1 1 30%;background:#ffffff;border-radius:12px;padding:28px;border:1px solid #bbf7d0;">
+        <p contenteditable="true" style="font-size:28px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">05</p>
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 6px 0;">Multivariate Analysis</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Price, location, service &amp; cuisine interactions.</p>
+      </div>
+      <div style="flex:1 1 30%;background:#ffffff;border-radius:12px;padding:28px;border:1px solid #bbf7d0;">
+        <p contenteditable="true" style="font-size:28px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">06</p>
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 6px 0;">Final Scorecard &amp; 90-Day Plan</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Actionable launch targets &amp; KPI gates.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide3" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">01 • BUSINESS CONTEXT</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Problem Statement &amp; Goal</h2>
+    <div style="flex-grow:1;display:flex;gap:40px;align-items:center;">
+      <div style="flex:1.1;">
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:22px;">
+          <li contenteditable="true" style="font-size:20px;color:#1b2e1e;"><b style="color:#dc2626;">Core Question:</b> Optimal cuisine, city, price, channel?</li>
+          <li contenteditable="true" style="font-size:20px;color:#1b2e1e;"><b style="color:#dc2626;">Market Saturation:</b> Beverages &amp; Fast Food depress ratings.</li>
+          <li contenteditable="true" style="font-size:20px;color:#1b2e1e;"><b style="color:#dc2626;">Price Sensitivity:</b> Demand drops above ₹552.50 ceiling.</li>
+          <li contenteditable="true" style="font-size:20px;color:#1b2e1e;"><b style="color:#dc2626;">Channel Disparity:</b> Delivery wins ratings; Dining builds votes.</li>
+          <li contenteditable="true" style="font-size:20px;color:#1b2e1e;"><b style="color:#16a34a;">Data-Driven Goal:</b> Low-risk 90-day launch blueprint.</li>
+        </ul>
+      </div>
+      <div style="flex:0.9;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://img.magnific.com/premium-photo/fresh-salad-bowl-with-colorful-vegetables-bright-light-white-background-aar-64-job-id-96e0f0c8cf4c422b92c0477bb579a810_1302551-1339.jpg" alt="Fresh vegetables salad bowl" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide4" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">01 • DATA AUDIT &amp; METHODOLOGY</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Dataset Overview &amp; Cleaning</h2>
+    <div style="display:flex;gap:32px;justify-content:space-around;margin:0 0 40px 0;">
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#16a34a;margin:0;">123,657</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:4px 0 0 0;">Menu Listings</p>
+      </div>
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#dc2626;margin:0;">914</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:4px 0 0 0;">Unique Outlets</p>
+      </div>
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#16a34a;margin:0;">17</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:4px 0 0 0;">Indian Cities</p>
+      </div>
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#dc2626;margin:0;">12</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:4px 0 0 0;">Raw Columns</p>
+      </div>
+    </div>
+    <div style="display:flex;gap:24px;align-items:center;">
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 8px 0;">Outlet-Level Grouping</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Prevents huge menus skewing scores.</p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 8px 0;">Non-Parametric Medians</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Eliminates ₹1,000+ luxury outlier distortion.</p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;font-weight:700;color:#14532d;margin:0 0 8px 0;">Median Imputation</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">City-cuisine medians preserve exact distributions.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide5" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">01 • TECHNICAL STACK</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Libraries Used in Python</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1 1 0;background:#f4fbf5;border-radius:12px;padding:32px;text-align:center;">
+        <i class="fa-solid fa-table" style="font-size:36px;color:#16a34a;margin-bottom:14px;"></i>
+        <h3 contenteditable="true" style="font-size:20px;color:#14532d;margin:0 0 6px 0;">Pandas</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Dataframes &amp; aggregation.</p>
+      </div>
+      <div style="flex:1 1 0;background:#fef2f2;border-radius:12px;padding:32px;text-align:center;">
+        <i class="fa-solid fa-square-root-variable" style="font-size:36px;color:#dc2626;margin-bottom:14px;"></i>
+        <h3 contenteditable="true" style="font-size:20px;color:#14532d;margin:0 0 6px 0;">NumPy</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Vectorized math arrays.</p>
+      </div>
+      <div style="flex:1 1 0;background:#f4fbf5;border-radius:12px;padding:32px;text-align:center;">
+        <i class="fa-solid fa-chart-line" style="font-size:36px;color:#16a34a;margin-bottom:14px;"></i>
+        <h3 contenteditable="true" style="font-size:20px;color:#14532d;margin:0 0 6px 0;">Matplotlib</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Core plotting engine.</p>
+      </div>
+      <div style="flex:1 1 0;background:#fef2f2;border-radius:12px;padding:32px;text-align:center;">
+        <i class="fa-solid fa-chart-area" style="font-size:36px;color:#dc2626;margin-bottom:14px;"></i>
+        <h3 contenteditable="true" style="font-size:20px;color:#14532d;margin:0 0 6px 0;">Seaborn</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Statistical heatmaps.</p>
+      </div>
+      <div style="flex:1 1 0;background:#f4fbf5;border-radius:12px;padding:32px;text-align:center;">
+        <i class="fa-solid fa-brain" style="font-size:36px;color:#16a34a;margin-bottom:14px;"></i>
+        <h3 contenteditable="true" style="font-size:20px;color:#14532d;margin:0 0 6px 0;">Scikit-Learn</h3>
+        <p contenteditable="true" style="font-size:16px;color:#3f5c45;margin:0;">Scaling &amp; preprocessing.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide6" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">01 • PYTHON AUDIT</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Check Data Quality</h2>
+    <div style="flex-grow:1;display:flex;gap:36px;align-items:center;">
+      <div style="flex:1.2;background:#112316;border-radius:14px;padding:28px;color:#d1fae5;font-family:&#39;Fira Code&#39;,monospace;font-size:17px;line-height:1.65;">
+        <pre style="margin:0;"><code># Dataset information
+df.info()
+
+# Missing values &amp; percentage
+print(df.isnull().sum())
+print(df.isnull().mean() * 100)
+
+# Duplicate rows
+print(&#34;Duplicates:&#34;, df.duplicated().sum())
+
+# Statistical summary
+df.describe()</code></pre>
+      </div>
+      <div style="flex:0.8;display:flex;flex-direction:column;gap:18px;">
+        <div style="background:#ffffff;border-radius:12px;padding:22px;">
+          <h3 contenteditable="true" style="font-size:19px;color:#16a34a;margin:0 0 6px 0;">Missing Values</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Imputed via city-cuisine median.</p>
+        </div>
+        <div style="background:#ffffff;border-radius:12px;padding:22px;">
+          <h3 contenteditable="true" style="font-size:19px;color:#dc2626;margin:0 0 6px 0;">Duplicates</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Removed exact listing collisions.</p>
+        </div>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide7" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">01 • PYTHON AUDIT</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Detecting Outliers via Boxplots</h2>
+    <div style="flex-grow:1;display:flex;gap:36px;align-items:center;">
+      <div style="flex:1.15;background:#112316;border-radius:14px;padding:28px;color:#d1fae5;font-family:&#39;Fira Code&#39;,monospace;font-size:17px;line-height:1.65;">
+        <pre style="margin:0;"><code>numeric_cols = df.select_dtypes(
+    include=np.number).columns
+
+plt.figure(figsize=(15, 8))
+sns.boxplot(data=df[[
+    &#39;Prices&#39;, &#39;Dining_Rating&#39;,
+    &#39;Delivery_Rating&#39;, &#39;Votes&#39;
+]])
+plt.xticks(rotation=45)
+plt.show()</code></pre>
+      </div>
+      <div style="flex:0.85;background:#fef2f2;border-radius:14px;padding:32px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#dc2626;margin:0 0 12px 0;">IQR Fence Rule</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0 0 10px 0;">Upper Fence = Q3 + 1.5 × IQR</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">Flags 4.7% of items above ₹552.50.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide8" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">01 • FEATURE ENGINEERING</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Creating Useful Variables</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;color:#16a34a;margin:0 0 8px 0;">Price_Tier</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Budget, Sweet Spot, Upper, Luxury.</p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;color:#dc2626;margin:0 0 8px 0;">Is_Bestseller</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Binary flag for Zomato tag.</p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;color:#16a34a;margin:0 0 8px 0;">Price_per_Vote</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Measures engagement acquisition efficiency.</p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:20px;color:#dc2626;margin:0 0 8px 0;">Outlet_Density</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Counts competitors per city-cuisine.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide9" style="width:1280px;height:720px;overflow:hidden;background:#e8f5e9;padding:64px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+    <p contenteditable="true" style="font-size:16px;font-weight:800;color:#dc2626;letter-spacing:2px;margin:0 0 12px 0;">SECTION 02 • STATISTICAL EDA</p>
+    <h1 contenteditable="true" style="font-size:60px;font-weight:800;color:#14532d;margin:0 0 16px 0;">Univariate Analysis</h1>
+    <p contenteditable="true" style="font-size:22px;color:#3f5c45;max-width:720px;margin:0;">Examining price skewness, rating normality, vote concentration, and bestseller distribution.</p>
+  </div><div class="slide-container" id="slide10" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">02 • UNIVARIATE ANALYSIS</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 24px 0;">Menu Price Distribution</h2>
+    <div style="flex-grow:1;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+      <p contenteditable="true" style="font-size:112px;font-weight:800;color:#dc2626;margin:0;line-height:1;">₹208.57</p>
+      <p contenteditable="true" style="font-size:22px;color:#3f5c45;margin:16px 0 0 0;">Median Menu-Item Price  (Mean: ₹241.38  |  Right-Skewed)</p>
+    </div>
+  </div><div class="slide-container" id="slide11" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">02 • PRICE HISTOGRAM</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Food Price Distribution Bands</h2>
+    <div id="chart-container" class="chart" style="flex-grow:1;display:flex;align-items:flex-end;gap:28px;padding:24px 40px 16px 40px;background:#ffffff;border-radius:16px;">
+      <div style="flex:1;text-align:center;">
+        <div style="height:170px;background:#86efac;border-radius:8px 8px 0 0;"></div>
+        <p contenteditable="true" style="font-size:16px;font-weight:700;margin:10px 0 0 0;">&lt; ₹150</p>
+      </div>
+      <div style="flex:1;text-align:center;">
+        <div style="height:310px;background:#16a34a;border-radius:8px 8px 0 0;"></div>
+        <p contenteditable="true" style="font-size:16px;font-weight:700;margin:10px 0 0 0;">₹150–₹250</p>
+      </div>
+      <div style="flex:1;text-align:center;">
+        <div style="height:260px;background:#22c55e;border-radius:8px 8px 0 0;"></div>
+        <p contenteditable="true" style="font-size:16px;font-weight:700;margin:10px 0 0 0;">₹250–₹350</p>
+      </div>
+      <div style="flex:1;text-align:center;">
+        <div style="height:130px;background:#fca5a5;border-radius:8px 8px 0 0;"></div>
+        <p contenteditable="true" style="font-size:16px;font-weight:700;margin:10px 0 0 0;">₹350–₹550</p>
+      </div>
+      <div style="flex:1;text-align:center;">
+        <div style="height:45px;background:#dc2626;border-radius:8px 8px 0 0;"></div>
+        <p contenteditable="true" style="font-size:16px;font-weight:700;margin:10px 0 0 0;">&gt; ₹552.50</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide12" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">02 • PRICING STRATEGY</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Optimal Launch Price Band</h2>
+    <div style="flex-grow:1;display:flex;gap:40px;align-items:center;">
+      <div style="flex:0.95;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://www.lifesambrosia.com/wp-content/uploads/Deep-Fried-Chicken-Wings-Recipe-Photo-11-scaled.jpg" alt="Crispy golden french fries and chicken wings" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1.05;display:flex;flex-direction:column;gap:20px;">
+        <div style="background:#f4fbf5;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:20px;color:#16a34a;margin:0 0 6px 0;">IQR ₹175 (₹135–₹310)</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Half of all dishes cluster here.</p>
+        </div>
+        <div style="background:#fef2f2;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:20px;color:#dc2626;margin:0 0 6px 0;">Upper Fence ₹552.50</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">Only 4.7% exceed this ceiling.</p>
+        </div>
+        <div style="background:#f4fbf5;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:20px;color:#14532d;margin:0 0 6px 0;">Target Core Band</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Price launch menu at ₹200–₹350.</p>
+        </div>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide13" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">02 • PARAMETRIC &amp; NON-PARAMETRIC STATS</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Univariate Statistical Summary</h2>
+    <table style="width:100%;border-collapse:collapse;background:#ffffff;border-radius:12px;overflow:hidden;font-size:18px;">
+      <thead>
+        <tr style="background:#14532d;color:#ffffff;text-align:left;">
+          <th contenteditable="true" style="padding:16px 20px;">Variable</th>
+          <th contenteditable="true" style="padding:16px 20px;">Mean</th>
+          <th contenteditable="true" style="padding:16px 20px;">Median (Q2)</th>
+          <th contenteditable="true" style="padding:16px 20px;">IQR</th>
+          <th contenteditable="true" style="padding:16px 20px;">Key Shape</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e5e7eb;">
+          <td contenteditable="true" style="padding:16px 20px;font-weight:700;">Prices (₹)</td>
+          <td contenteditable="true" style="padding:16px 20px;">₹241.38</td>
+          <td contenteditable="true" style="padding:16px 20px;">₹208.57</td>
+          <td contenteditable="true" style="padding:16px 20px;">₹175.00</td>
+          <td contenteditable="true" style="padding:16px 20px;">Right-skewed</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e5e7eb;background:#f9fafb;">
+          <td contenteditable="true" style="padding:16px 20px;font-weight:700;">Dining Rating</td>
+          <td contenteditable="true" style="padding:16px 20px;">3.80 ★</td>
+          <td contenteditable="true" style="padding:16px 20px;">3.82 ★</td>
+          <td contenteditable="true" style="padding:16px 20px;">0.30 ★</td>
+          <td contenteditable="true" style="padding:16px 20px;">Tight cluster</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e5e7eb;">
+          <td contenteditable="true" style="padding:16px 20px;font-weight:700;">Delivery Rating</td>
+          <td contenteditable="true" style="padding:16px 20px;">3.96 ★</td>
+          <td contenteditable="true" style="padding:16px 20px;">4.00 ★</td>
+          <td contenteditable="true" style="padding:16px 20px;">0.30 ★</td>
+          <td contenteditable="true" style="padding:16px 20px;">0.64% outliers</td>
+        </tr>
+        <tr style="border-bottom:1px solid #e5e7eb;background:#f9fafb;">
+          <td contenteditable="true" style="padding:16px 20px;font-weight:700;">Total Votes</td>
+          <td contenteditable="true" style="padding:16px 20px;">280.6</td>
+          <td contenteditable="true" style="padding:16px 20px;">148.0</td>
+          <td contenteditable="true" style="padding:16px 20px;">487.0</td>
+          <td contenteditable="true" style="padding:16px 20px;">Power-law skew</td>
+        </tr>
+        <tr>
+          <td contenteditable="true" style="padding:16px 20px;font-weight:700;">Bestseller Share</td>
+          <td contenteditable="true" style="padding:16px 20px;">13.5%</td>
+          <td contenteditable="true" style="padding:16px 20px;">NONE</td>
+          <td contenteditable="true" style="padding:16px 20px;">Binary</td>
+          <td contenteditable="true" style="padding:16px 20px;">14 Zomato tags</td>
+        </tr>
+      </tbody>
+    </table>
+  </div><div class="slide-container" id="slide14" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">02 • CATEGORICAL FREQUENCY</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Top Cuisines Hold 63.2% Supply</h2>
+    <div style="flex-grow:1;display:flex;flex-direction:column;justify-content:center;gap:22px;">
+      <div style="display:flex;align-items:center;gap:20px;">
+        <p contenteditable="true" style="width:220px;font-size:19px;font-weight:700;margin:0;">North Indian</p>
+        <div style="flex:1;height:36px;background:#e5e7eb;border-radius:8px;overflow:hidden;"><div style="width:82%;height:100%;background:#16a34a;"></div></div>
+        <p contenteditable="true" style="width:80px;font-size:18px;font-weight:700;margin:0;">Top 1</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:20px;">
+        <p contenteditable="true" style="width:220px;font-size:19px;font-weight:700;margin:0;">Chinese</p>
+        <div style="flex:1;height:36px;background:#e5e7eb;border-radius:8px;overflow:hidden;"><div style="width:68%;height:100%;background:#22c55e;"></div></div>
+        <p contenteditable="true" style="width:80px;font-size:18px;font-weight:700;margin:0;">Top 2</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:20px;">
+        <p contenteditable="true" style="width:220px;font-size:19px;font-weight:700;margin:0;">Fast Food</p>
+        <div style="flex:1;height:36px;background:#e5e7eb;border-radius:8px;overflow:hidden;"><div style="width:54%;height:100%;background:#dc2626;"></div></div>
+        <p contenteditable="true" style="width:80px;font-size:18px;font-weight:700;margin:0;">High Comp</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:20px;">
+        <p contenteditable="true" style="width:220px;font-size:19px;font-weight:700;margin:0;">Beverages</p>
+        <div style="flex:1;height:36px;background:#e5e7eb;border-radius:8px;overflow:hidden;"><div style="width:45%;height:100%;background:#ef4444;"></div></div>
+        <p contenteditable="true" style="font-size:18px;font-weight:700;width:80px;margin:0;">Saturated</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide15" style="width:1280px;height:720px;overflow:hidden;background:#fef2f2;padding:64px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+    <p contenteditable="true" style="font-size:16px;font-weight:800;color:#16a34a;letter-spacing:2px;margin:0 0 12px 0;">SECTION 03 • PAIRWISE ANALYSIS</p>
+    <h1 contenteditable="true" style="font-size:60px;font-weight:800;color:#991b1b;margin:0 0 16px 0;">Bivariate Analysis</h1>
+    <p contenteditable="true" style="font-size:22px;color:#57534e;max-width:720px;margin:0;">Testing correlations, price-tier ratings, bestseller vote multipliers, and channel trade-offs.</p>
+  </div><div class="slide-container" id="slide16" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">03 • DEMAND VS. QUALITY</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Cuisine Votes vs. Average Rating</h2>
+    <div style="flex-grow:1;display:flex;gap:40px;align-items:center;">
+      <div style="flex:1;display:flex;flex-direction:column;gap:20px;">
+        <div style="background:#f4fbf5;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:22px;color:#16a34a;margin:0 0 6px 0;">Kebab</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">3.90★  |  422.5 median votes.</p>
+        </div>
+        <div style="background:#f4fbf5;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:0 0 6px 0;">Desserts</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">3.93★  |  185 median votes.</p>
+        </div>
+        <div style="background:#fef2f2;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:22px;color:#dc2626;margin:0 0 6px 0;">Fast Food</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">3.83★  |  Overcrowded market.</p>
+        </div>
+      </div>
+      <div style="flex:0.95;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://img.magnific.com/premium-photo/mixed-grill-kebab-platter-with-chicken-beef-food-photography_813671-3732.jpg?semt=ais_hybrid&amp;w=740&amp;q=80" alt="Grilled kebab platter" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide17" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">03 • PEARSON &amp; SPEARMAN MATRIX</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Bivariate Correlation Highlights</h2>
+    <div style="flex-grow:1;display:flex;gap:32px;align-items:center;justify-content:center;">
+      <div style="flex:1;background:#ffffff;border-radius:16px;padding:40px;text-align:center;">
+        <p contenteditable="true" style="font-size:64px;font-weight:800;color:#16a34a;margin:0;">r = 0.03</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:12px 0 6px 0;">Price vs. Rating</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Higher price never guarantees ratings.</p>
+      </div>
+      <div style="flex:1;background:#ffffff;border-radius:16px;padding:40px;text-align:center;">
+        <p contenteditable="true" style="font-size:64px;font-weight:800;color:#dc2626;margin:0;">r = -0.15</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:12px 0 6px 0;">Saturation vs. Quality</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Crowded markets depress restaurant scores.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide18" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">03 • PRICE TIER BENCHMARKS</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Price Tier vs. Mean Rating</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1;background:#f4fbf5;border-radius:12px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#14532d;margin:0;">3.89 ★</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:8px 0 0 0;">Budget (&lt; ₹150)</p>
+      </div>
+      <div style="flex:1;background:#16a34a;border-radius:12px;padding:32px;text-align:center;color:#ffffff;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;margin:0;">3.92 ★</p>
+        <p contenteditable="true" style="font-size:18px;margin:8px 0 0 0;">Sweet Spot (₹200–₹350)</p>
+      </div>
+      <div style="flex:1;background:#f4fbf5;border-radius:12px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#14532d;margin:0;">3.91 ★</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:8px 0 0 0;">Upper Mid (₹350–₹550)</p>
+      </div>
+      <div style="flex:1;background:#fef2f2;border-radius:12px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#dc2626;margin:0;">3.94 ★</p>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:8px 0 0 0;">Luxury (&gt; ₹552.50)</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide19" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">03 • MERCHANDISING IMPACT</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 24px 0;">Bestseller Tag Vote Multiplier</h2>
+    <div style="flex-grow:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+      <p contenteditable="true" style="font-size:96px;font-weight:800;color:#16a34a;margin:0;line-height:1;">5x – 10x</p>
+      <p contenteditable="true" style="font-size:24px;color:#14532d;margin:16px 0 12px 0;">Higher Median Votes for Bestsellers</p>
+      <p contenteditable="true" style="font-size:18px;color:#dc2626;margin:0;">Price-per-Vote drops: ₹186.45 → ₹156.43</p>
+    </div>
+  </div><div class="slide-container" id="slide20" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">04 • CUISINE SELECTION</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">Winning Menu Combo: Desserts &amp; Kebab</h2>
+    <div style="flex-grow:1;display:flex;gap:40px;align-items:center;">
+      <div style="flex:0.95;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://placehold.co/600x400/png" alt="Indian desserts gulab jamun and ice cream" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1.05;display:flex;flex-direction:column;gap:20px;">
+        <div style="background:#f4fbf5;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:22px;color:#16a34a;margin:0 0 6px 0;">Desserts (Mainstream Pick)</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">3.93★ across 90 outlets.</p>
+        </div>
+        <div style="background:#fef2f2;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:22px;color:#dc2626;margin:0 0 6px 0;">Kebab (High Engagement)</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">422.5 votes with 12 competitors.</p>
+        </div>
+        <div style="background:#f4fbf5;border-radius:12px;padding:24px;">
+          <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:0 0 6px 0;">Top Keywords</h3>
+          <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Biryani, Paneer Tikka, Ice Cream.</p>
+        </div>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide21" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">04 • GEOGRAPHIC SELECTION</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Macro-City Demand (Median Votes)</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1;background:#16a34a;color:#ffffff;border-radius:14px;padding:36px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;margin:0;">186</p>
+        <h3 contenteditable="true" style="font-size:22px;margin:10px 0 6px 0;">#1 Ahmedabad</h3>
+        <p contenteditable="true" style="font-size:18px;margin:0;">Launch market leader.</p>
+      </div>
+      <div style="flex:1;background:#ffffff;border-radius:14px;padding:36px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#14532d;margin:0;">179.5</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:10px 0 6px 0;">#2 Pune</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Phase-2 expansion target.</p>
+      </div>
+      <div style="flex:1;background:#fef2f2;border-radius:14px;padding:36px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#dc2626;margin:0;">107</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#991b1b;margin:10px 0 6px 0;">Bangalore</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">Diluted by fragmentation.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide22" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">05 • PAIRED T-TEST (T = 12.15, P &lt; 0.001)</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Winning Hybrid Formula: 70% Delivery + 30% Dine-In</h2>
+    <div style="flex-grow:1;display:flex;gap:32px;align-items:center;">
+      <div style="flex:1;background:#f4fbf5;border-radius:16px;padding:40px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#16a34a;margin:0;">3.96 ★</p>
+        <h3 contenteditable="true" style="font-size:24px;color:#14532d;margin:12px 0 8px 0;">Delivery Channel (70%)</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">+0.16★ lift across 314 outlets.</p>
+      </div>
+      <div style="flex:1;background:#fef2f2;border-radius:16px;padding:40px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#dc2626;margin:0;">3.80 ★</p>
+        <h3 contenteditable="true" style="font-size:24px;color:#991b1b;margin:12px 0 8px 0;">Dine-In Channel (30%)</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">Drives social proof (553 outlets).</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide23" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">05 • MULTIVARIATE ANALYSIS</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Strongest Drivers of Restaurant Rating</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1;background:#ffffff;border-radius:14px;padding:36px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#16a34a;margin:0;">r = 0.43</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:10px 0 6px 0;">Votes</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Strongest rating predictor.</p>
+      </div>
+      <div style="flex:1;background:#ffffff;border-radius:14px;padding:36px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#dc2626;margin:0;">r = 0.42</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:10px 0 6px 0;">Book Table</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Reservation boosts engagement.</p>
+      </div>
+      <div style="flex:1;background:#ffffff;border-radius:14px;padding:36px;text-align:center;">
+        <p contenteditable="true" style="font-size:56px;font-weight:800;color:#16a34a;margin:0;">r = 0.38</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:10px 0 6px 0;">Cost</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Moderate positive correlation.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide24" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">05 • INTERACTION EFFECTS</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Key Three-Way Findings</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1;background:#f4fbf5;border-radius:12px;padding:32px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#16a34a;margin:0 0 8px 0;">Hybrid Delivery Paradox</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Mid-tier delivery venues score highest.</p>
+      </div>
+      <div style="flex:1;background:#fef2f2;border-radius:12px;padding:32px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#dc2626;margin:0 0 8px 0;">Reservation Multiplier</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">Booking doubles ₹700+ tier votes.</p>
+      </div>
+      <div style="flex:1;background:#f4fbf5;border-radius:12px;padding:32px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:0 0 8px 0;">Saturation Penalty</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">BTM budget drops to 3.48★.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide25" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">06 • FINAL SCORECARD</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">90-Day KPI Gates &amp; Targets</h2>
+    <div style="flex-grow:1;display:flex;gap:32px;align-items:center;justify-content:space-around;">
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:64px;font-weight:800;color:#16a34a;margin:0;">≥ 4.10 ★</p>
+        <p contenteditable="true" style="font-size:20px;color:#3f5c45;margin:8px 0 0 0;">Target Rating</p>
+      </div>
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:64px;font-weight:800;color:#dc2626;margin:0;">+35%</p>
+        <p contenteditable="true" style="font-size:20px;color:#3f5c45;margin:8px 0 0 0;">Vote Growth</p>
+      </div>
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:64px;font-weight:800;color:#16a34a;margin:0;">70%</p>
+        <p contenteditable="true" style="font-size:20px;color:#3f5c45;margin:8px 0 0 0;">Delivery Share</p>
+      </div>
+      <div style="text-align:center;">
+        <p contenteditable="true" style="font-size:64px;font-weight:800;color:#dc2626;margin:0;">≥ 28%</p>
+        <p contenteditable="true" style="font-size:20px;color:#3f5c45;margin:8px 0 0 0;">Gross Margin</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide26" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">06 • EXECUTION ROADMAP</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Phased 90-Day Rollout</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1;background:#f4fbf5;border-radius:14px;padding:32px;">
+        <p contenteditable="true" style="font-size:15px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">MONTH 1 (DAYS 1–30)</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:0 0 10px 0;">Cloud Kitchen Launch</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Navrangpura / C G Road base.</p>
+      </div>
+      <div style="flex:1;background:#fef2f2;border-radius:14px;padding:32px;">
+        <p contenteditable="true" style="font-size:15px;font-weight:800;color:#16a34a;margin:0 0 8px 0;">MONTH 2 (DAYS 31–60)</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#991b1b;margin:0 0 10px 0;">Bestseller Optimization</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f1d1d;margin:0;">Promote combos &amp; spill-proof packs.</p>
+      </div>
+      <div style="flex:1;background:#f4fbf5;border-radius:14px;padding:32px;">
+        <p contenteditable="true" style="font-size:15px;font-weight:800;color:#dc2626;margin:0 0 8px 0;">MONTH 3 (DAYS 61–90)</p>
+        <h3 contenteditable="true" style="font-size:22px;color:#14532d;margin:0 0 10px 0;">Dine-In &amp; Pune Prep</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Open 30% counter &amp; scale.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide27" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">STRATEGIC REVIEW</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 28px 0;">SWOT Analysis</h2>
+    <div style="flex-grow:1;display:flex;flex-wrap:wrap;gap:20px;align-items:center;">
+      <div style="flex:1 1 46%;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#16a34a;margin:0 0 10px 0;">Strengths</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Data-backed pricing &amp; stronger delivery ratings.</p>
+      </div>
+      <div style="flex:1 1 46%;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#dc2626;margin:0 0 10px 0;">Weaknesses</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">No direct profit or sales data.</p>
+      </div>
+      <div style="flex:1 1 46%;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#16a34a;margin:0 0 10px 0;">Opportunities</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Desserts, Kebab, Ahmedabad delivery-first launch.</p>
+      </div>
+      <div style="flex:1 1 46%;background:#ffffff;border-radius:12px;padding:28px;">
+        <h3 contenteditable="true" style="font-size:22px;color:#dc2626;margin:0 0 10px 0;">Threats</h3>
+        <p contenteditable="true" style="font-size:18px;color:#3f5c45;margin:0;">Saturation, price wars, operational challenges.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide28" style="width:1280px;height:720px;overflow:hidden;background:#ffffff;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#16a34a;margin:0 0 8px 0;">METHODOLOGY BOUNDARIES</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Limitations &amp; Future Scope</h2>
+    <div style="flex-grow:1;display:flex;gap:32px;align-items:center;">
+      <div style="flex:1;background:#fef2f2;border-radius:14px;padding:36px;">
+        <h3 contenteditable="true" style="font-size:24px;color:#dc2626;margin:0 0 16px 0;">Limitations</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:18px;color:#3f1d1d;">
+          <li contenteditable="true">• Listings only; no transaction prices.</li>
+          <li contenteditable="true">• Ratings exclude net profitability.</li>
+          <li contenteditable="true">• Static snapshot, not real-time.</li>
+        </ul>
+      </div>
+      <div style="flex:1;background:#f4fbf5;border-radius:14px;padding:36px;">
+        <h3 contenteditable="true" style="font-size:24px;color:#16a34a;margin:0 0 16px 0;">Future Scope</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:18px;color:#14532d;">
+          <li contenteditable="true">• Integrate actual sales &amp; margins.</li>
+          <li contenteditable="true">• Run NLP review sentiment analysis.</li>
+          <li contenteditable="true">• Build demand prediction ML models.</li>
+        </ul>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide29" style="width:1280px;height:720px;overflow:hidden;background:#f4fbf5;padding:48px 64px;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#dc2626;margin:0 0 8px 0;">06 • FINAL DECISION</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#14532d;margin:0 0 36px 0;">Recommended Pilot Launch Blueprint</h2>
+    <div style="flex-grow:1;display:flex;gap:24px;align-items:center;">
+      <div style="flex:1;background:#16a34a;color:#ffffff;border-radius:14px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;margin:0 0 8px 0;">LOCATION</p>
+        <h3 contenteditable="true" style="font-size:28px;margin:0;">Ahmedabad</h3>
+      </div>
+      <div style="flex:1;background:#dc2626;color:#ffffff;border-radius:14px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;margin:0 0 8px 0;">CUISINE</p>
+        <h3 contenteditable="true" style="font-size:28px;margin:0;">Desserts &amp; Kebab</h3>
+      </div>
+      <div style="flex:1;background:#16a34a;color:#ffffff;border-radius:14px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;margin:0 0 8px 0;">PRICE</p>
+        <h3 contenteditable="true" style="font-size:28px;margin:0;">₹200–₹350</h3>
+      </div>
+      <div style="flex:1;background:#dc2626;color:#ffffff;border-radius:14px;padding:32px;text-align:center;">
+        <p contenteditable="true" style="font-size:14px;font-weight:700;margin:0 0 8px 0;">CHANNEL</p>
+        <h3 contenteditable="true" style="font-size:28px;margin:0;">Delivery-First</h3>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide30" style="width:1280px;height:720px;overflow:hidden;background:#0e2a17;padding:64px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+    <p contenteditable="true" style="font-size:15px;font-weight:700;color:#4ade80;letter-spacing:2px;margin:0 0 16px 0;">
+      INTERNSHIP &amp; GITHUB PORTFOLIO SUBMISSION
+    </p>
+    <h1 contenteditable="true" style="font-size:64px;font-weight:800;color:#ffffff;margin:0 0 16px 0;">
+      Thank <span style="color:#ef4444;">You!</span>
+    </h1>
+    <p contenteditable="true" style="font-size:26px;font-weight:700;color:#86efac;margin:0 0 12px 0;">
+      Sudip Chakraborty  •  Team Neuronauts
+    </p>
+    <p contenteditable="true" style="font-size:19px;color:#d1fae5;margin:0 0 28px 0;">
+      Government College of Engineering and Ceramic Technology
+    </p>
+    <div style="width:80px;height:4px;background:#ef4444;margin:0 0 24px 0;"></div>
+    <p contenteditable="true" style="font-size:16px;color:#a7f3d0;margin:0;">
+      123,657 Zomato Records Audited  •  Univariate, Bivariate &amp; Multivariate EDA Verified
+    </p>
+  </div><div class="slide-container slide-attributions" id="slide-attributions-1"><div class="attribution-safe-zone"><h2 class="slide-title">Image Sources</h2><div class="content-area"><ul class="attribution-list"><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8PUm3tJ77g7iEuoE9LfdoeRQlqLFBnm3IbfBSlcWlqgPK1sAzmFazhDXpHjlg" alt="Thumbnail for www.magnific.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://img.magnific.com/premium-photo/vegetable-biryani-platter-rustic-table-traditional-indian-festive-food-eid-celebration-catering-marketing_1121645-34737.jpg?semt=ais_hybrid&amp;w=740&amp;q=80</p><p class="attribution__title">Source: <a href="https://www.magnific.com/free-photos-vectors/bombay-biryani/13" target="_blank" class="attribution__link">www.magnific.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa_PkXuw9YgkRs0N2LzOX8E9OfuUHx7Ti612GuFAP60XdUtZIPoN4ehcGLKU4U" alt="Thumbnail for www.magnific.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://img.magnific.com/premium-photo/fresh-salad-bowl-with-colorful-vegetables-bright-light-white-background-aar-64-job-id-96e0f0c8cf4c422b92c0477bb579a810_1302551-1339.jpg</p><p class="attribution__title">Source: <a href="https://www.magnific.com/premium-photo/fresh-salad-bowl-with-colorful-vegetables-bright-light-white-background-aar-64-job-id-96e0f0c8cf4c422b92c0477bb579a810_256090063.htm" target="_blank" class="attribution__link">www.magnific.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPYpC_4lOACgWaUT3CcgwbgjfplICqtlQQJeaWr054SDEzgDFAQ3wyXlby0ByF" alt="Thumbnail for www.lifesambrosia.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://www.lifesambrosia.com/wp-content/uploads/Deep-Fried-Chicken-Wings-Recipe-Photo-11-scaled.jpg</p><p class="attribution__title">Source: <a href="https://www.lifesambrosia.com/cajun-fried-chicken-wings-recipe/" target="_blank" class="attribution__link">www.lifesambrosia.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_Mq4BV8P1VjOcxtEcXUxAK16OUOJeLMDvdE9IsjSuga_RP57-_nyTfjOGDUiN" alt="Thumbnail for www.magnific.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://img.magnific.com/premium-photo/mixed-grill-kebab-platter-with-chicken-beef-food-photography_813671-3732.jpg?semt=ais_hybrid&amp;w=740&amp;q=80</p><p class="attribution__title">Source: <a href="https://www.magnific.com/free-photos-vectors/mixed-kebab-platter" target="_blank" class="attribution__link">www.magnific.com</a></p></div></li></ul></div></div></div></div></div><script>/**
+ * Fetches an image blob using a method that attempts to bypass CORS issues
+ * by adding 'alr=yes' to the URL and following redirects.
+ * @param {string} urlString
+ * @return {!Promise<!Blob>}
+ */
+async function fetchFifeImageBlobUsingAlr(urlString) {
+  if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+    throw new Error('Input URL is already a blob or data URL.');
+  }
+  let url = new URL(urlString, window.location.href);
+  url.searchParams.set('alr', 'yes');
+  for (let i = 0; i < 5; i++) {
+    const response = await fetch(url.toString(), {credentials: 'include'});
+    if (!response.ok) {
+      throw new Error(`Fetch received not OK response: ${response.status}`);
+    }
+    if (!response.headers.get('content-type')?.startsWith('text/plain')) {
+      const blob = await response.blob();
+      if (blob.size > 0 && blob.type.startsWith('image/')) {
+        return blob;
+      }
+      throw new Error('Fetched blob is not a valid image.');
+    }
+    url = new URL(await response.text());
+  }
+  throw new Error('Exceeded maximum number of redirects.');
+}
+
+/**
+ * Updates image sources using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateImageSourcesUsingAlr() {
+  // Use Promise.all to handle all updates concurrently for better performance.
+  await Promise.all(
+      Array.from(document.querySelectorAll('img'), async (img) => {
+        // Only proceed if the img tag has a valid 'src' attribute with a
+        // googleusercontent URL.
+        if (img.src && img.src.includes('googleusercontent')) {
+          try {
+            const blob = await fetchFifeImageBlobUsingAlr(img.src);
+            // Create a new URL from the Blob and set it as the image's source.
+            img.src = URL.createObjectURL(blob);
+          } catch (error) {
+            // Do nothing.
+          }
+        }
+      }));
+}
+
+/**
+ * Updates background images using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateBackgroundImagesUsingAlr() {
+  // Find all elements with a googleusercontent background image.
+  const elementsToProcess =
+      document.querySelectorAll('[style*="googleusercontent"]');
+  const urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+
+  await Promise.all(Array.from(elementsToProcess, async (element) => {
+    const backgroundImage = element.style.backgroundImage;
+    const match = backgroundImage.match(urlRegex);
+
+    if (match && match[2]) {
+      const originalUrl = match[2];
+      try {
+        const blob = await fetchFifeImageBlobUsingAlr(originalUrl);
+        const blobUrl = URL.createObjectURL(blob);
+
+        // Directly update the element's style property.
+        element.style.backgroundImage =
+            backgroundImage.replace(originalUrl, blobUrl);
+      } catch (error) {
+        // Do nothing.
+      }
+    }
+  }));
+}
+
+// --- SLIDESHOW LOGIC ---
+/**
+ * Initializes the slideshow UI logic.
+ */
+function initializeSlideshowUi() {
+  const slides = document.querySelectorAll('.slide-container');
+  const prevButton = document.getElementById('prev-slide');
+  const nextButton = document.getElementById('next-slide');
+  const slideCounter = document.getElementById('slide-counter');
+  let currentSlide = 0;
+
+  function updateUi() {
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('active', index === currentSlide);
+    });
+    prevButton.disabled = currentSlide === 0;
+    nextButton.disabled = currentSlide === slides.length - 1;
+    slideCounter.textContent = slideCounter.dataset.format === 'compact'
+        ? `${currentSlide + 1} of ${slides.length}`
+        : `Slide ${currentSlide + 1} of ${slides.length}`;
+  }
+
+  function showNextSlide() {
+    if (currentSlide < slides.length - 1) {
+      currentSlide++;
+      updateUi();
+    }
+  }
+
+  function showPrevSlide() {
+    if (currentSlide > 0) {
+      currentSlide--;
+      updateUi();
+    }
+  }
+
+  nextButton.addEventListener('click', showNextSlide);
+  prevButton.addEventListener('click', showPrevSlide);
+  document.addEventListener('keydown', (e) => {
+    // Don't intercept arrow keys when the user is editing text.
+    const el = e.target;
+    if (el.isContentEditable || el.tagName === 'INPUT' ||
+        el.tagName === 'TEXTAREA') {
+      return;
+    }
+    if (e.key === 'ArrowRight') {
+      showNextSlide();
+    } else if (e.key === 'ArrowLeft') {
+      showPrevSlide();
+    }
+  });
+
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const darkIcon = document.getElementById('theme-toggle-dark-icon');
+  const lightIcon = document.getElementById('theme-toggle-light-icon');
+  const htmlEl = document.documentElement;
+
+  function setTheme(isDark) {
+    htmlEl.classList.toggle('dark', isDark);
+    darkIcon.classList.toggle('hidden', isDark);
+    lightIcon.classList.toggle('hidden', !isDark);
+    localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+  }
+  const isDarkMode = localStorage.getItem('color-theme') === 'dark' ||
+      (!('color-theme' in localStorage) &&
+       window.matchMedia('(prefers-color-scheme: dark)').matches);
+  setTheme(isDarkMode);
+  themeToggleBtn.addEventListener(
+      'click', () => setTheme(!htmlEl.classList.contains('dark')));
+
+  function updateScale() {
+    const baseWidth = 1280;
+    const baseHeight = 720;
+    const slideshowWrapper = document.getElementById('slideshow-wrapper');
+    const slideshowHolder = document.getElementById('slideshow-holder');
+
+    // Subtract padding to get the actual content area dimensions.
+    const holderStyle = getComputedStyle(slideshowHolder);
+    const paddingX = parseFloat(holderStyle.paddingLeft) +
+        parseFloat(holderStyle.paddingRight);
+    const paddingY = parseFloat(holderStyle.paddingTop) +
+        parseFloat(holderStyle.paddingBottom);
+    const availableWidth = slideshowHolder.clientWidth - paddingX;
+    const availableHeight = slideshowHolder.clientHeight - paddingY;
+
+    // Calculate the scale ratio based on both width and height.
+    const scaleX = availableWidth / baseWidth;
+    const scaleY = availableHeight / baseHeight;
+
+    // Use the smaller of the two ratios to ensure it fits.
+    const finalScale = Math.min(scaleX, scaleY);
+
+    // CSS zoom scales both visual appearance and layout box size,
+    // unlike transform:scale() which only affects visual rendering.
+    slideshowWrapper.style.zoom = finalScale;
+  }
+
+  updateUi();
+  updateScale();
+  window.addEventListener('resize', updateScale);
+}
+
+document.addEventListener('DOMContentLoaded', async function() {
+  await Promise.all(
+      [updateImageSourcesUsingAlr(), updateBackgroundImagesUsingAlr()]);
+  initializeSlideshowUi();
+});
+</script></body></html>
